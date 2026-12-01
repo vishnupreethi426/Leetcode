@@ -6,41 +6,33 @@ class Solution {
             return s;
         }
 
-        char[][] arr = new char[numRows][s.length()];
+        StringBuilder[] rows = new StringBuilder[numRows];
 
-        int i = 0;
-        int j = 0;
-        int k = 0;
+        for (int i = 0; i < numRows; i++) {
+            rows[i] = new StringBuilder();
+        }
 
-        while (k < s.length()) {
+        int row = 0;
+        int direction = 1;
 
-            // Move vertically down
-            while (i < numRows && k < s.length()) {
-                arr[i][j] = s.charAt(k);
-                i++;
-                k++;
+        for (int i = 0; i < s.length(); i++) {
+
+            rows[row].append(s.charAt(i));
+
+            if (row == 0) {
+                direction = 1;
+            }
+            else if (row == numRows - 1) {
+                direction = -1;
             }
 
-            i = numRows - 2;
-            j++;
-
-            // Move diagonally up
-            while (i > 0 && k < s.length()) {
-                arr[i][j] = s.charAt(k);
-                i--;
-                j++;
-                k++;
-            }
+            row = row + direction;
         }
 
         StringBuilder result = new StringBuilder();
 
-        for (int a = 0; a < numRows; a++) {
-            for (int b = 0; b < s.length(); b++) {
-                if (arr[a][b] != '\0') {
-                    result.append(arr[a][b]);
-                }
-            }
+        for (int i = 0; i < numRows; i++) {
+            result.append(rows[i]);
         }
 
         return result.toString();
