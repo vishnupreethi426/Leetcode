@@ -2,37 +2,61 @@
 class Solution {
     public String getPermutation(int n, int k) {
 
-        ArrayList<Integer> list = new ArrayList<>();
-
-        int fact = 1;
+        int[] fact = new int[n + 1];
+        fact[0] = 1;
 
         for (int i = 1; i <= n; i++) {
-            list.add(i);
+            fact[i] = fact[i - 1] * i;
         }
 
-        for (int i = 1; i < n; i++) {
-            fact = fact * i;
+        int[] tree = new int[n + 1];
+
+        for (int i = 1; i <= n; i++) {
+            update(tree, i, 1);
         }
 
-        k = k - 1;
+        k--;
 
-        String ans = "";
+        StringBuilder ans = new StringBuilder();
 
-        while (list.size() > 0) {
+        for (int i = n; i >= 1; i--) {
 
-            int index = k / fact;
+            int index = k / fact[i - 1] + 1;
 
-            ans = ans + list.get(index);
+            int num = find(tree, index);
 
-            list.remove(index);
+            ans.append(num);
 
-            k = k % fact;
+            update(tree, num, -1);
 
-            if (list.size() > 0) {
-                fact = fact / list.size();
+            k = k % fact[i - 1];
+        }
+
+        return ans.toString();
+    }
+
+    void update(int[] tree, int i, int val) {
+        while (i < tree.length) {
+            tree[i] += val;
+            i += i & -i;
+        }
+    }
+
+    int find(int[] tree, int k) {
+
+        int index = 0;
+
+        for (int i = 4; i >= 0; i--) {
+
+            int next = index + (1 << i);
+
+            if (next < tree.length && tree[next] < k) {
+                index = next;
+                k -= tree[next];
             }
         }
 
-        return ans;
+        return index + 1;
     }
 }
+
