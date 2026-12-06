@@ -14,43 +14,40 @@
  * }
  */
 
+
 class Solution {
     public List<List<Integer>> pathSum(TreeNode root, int targetSum) {
 
         List<List<Integer>> result = new ArrayList<>();
+        List<Integer> path = new ArrayList<>();
 
-        solve(root, targetSum, new ArrayList<>(), result);
+        dfs(root, targetSum, path, result);
 
         return result;
     }
 
-    public void solve(TreeNode root, int targetSum,
-                      List<Integer> path,
-                      List<List<Integer>> result) {
+    public void dfs(TreeNode root, int sum,
+                    List<Integer> path,
+                    List<List<Integer>> result) {
 
         if (root == null) {
             return;
         }
 
         path.add(root.val);
+        sum -= root.val;
 
         if (root.left == null && root.right == null) {
 
-            int sum = 0;
-
-            for (int num : path) {
-                sum += num;
+            if (sum == 0) {
+                result.add(new ArrayList<>(path));
             }
 
-            if (sum == targetSum) {
-                result.add(path);
-            }
-
-            return;
+        } else {
+            dfs(root.left, sum, path, result);
+            dfs(root.right, sum, path, result);
         }
 
-        solve(root.left, targetSum, new ArrayList<>(path), result);
-
-        solve(root.right, targetSum, new ArrayList<>(path), result);
+        path.remove(path.size() - 1);
     }
 }
