@@ -456,6 +456,7 @@
 | [0098-validate-binary-search-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/vishnupreethi426/Leetcode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/vishnupreethi426/Leetcode/tree/master/0200-number-of-islands) |
 | [0257-binary-tree-paths](https://github.com/vishnupreethi426/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0463-island-perimeter](https://github.com/vishnupreethi426/Leetcode/tree/master/0463-island-perimeter) |
@@ -465,6 +466,7 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/vishnupreethi426/Leetcode/tree/master/0112-path-sum) |
 | [0127-word-ladder](https://github.com/vishnupreethi426/Leetcode/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/vishnupreethi426/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/vishnupreethi426/Leetcode/tree/master/0463-island-perimeter) |
@@ -524,6 +526,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vishnupreethi426/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/vishnupreethi426/Leetcode/tree/master/0112-path-sum) |
 | [0257-binary-tree-paths](https://github.com/vishnupreethi426/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
@@ -536,6 +539,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vishnupreethi426/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/vishnupreethi426/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/vishnupreethi426/Leetcode/tree/master/0112-path-sum) |
 | [0257-binary-tree-paths](https://github.com/vishnupreethi426/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Search
 |  |
