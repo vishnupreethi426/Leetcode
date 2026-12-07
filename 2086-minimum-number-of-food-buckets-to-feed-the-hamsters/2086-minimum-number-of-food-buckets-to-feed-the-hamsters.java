@@ -9,24 +9,24 @@ class Solution {
 
             if (arr[i] == 'H') {
 
-                // Already fed by left bucket
+
                 if (i > 0 && arr[i - 1] == 'B') {
                     continue;
                 }
 
-                // Place bucket on right
+
                 if (i + 1 < arr.length && arr[i + 1] == '.') {
                     arr[i + 1] = 'B';
                     count++;
                 }
 
-                // Place bucket on left
+
                 else if (i > 0 && arr[i - 1] == '.') {
                     arr[i - 1] = 'B';
                     count++;
                 }
 
-                // Cannot feed this hamster
+
                 else {
                     return -1;
                 }
