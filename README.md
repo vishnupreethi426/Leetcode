@@ -384,6 +384,7 @@
 | [0002-add-two-numbers](https://github.com/vishnupreethi426/Leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0061-rotate-list) |
+| [0086-partition-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0086-partition-list) |
 | [0147-insertion-sort-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vishnupreethi426/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -410,6 +411,7 @@
 | [0042-trapping-rain-water](https://github.com/vishnupreethi426/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vishnupreethi426/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0086-partition-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/vishnupreethi426/Leetcode/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/vishnupreethi426/Leetcode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/vishnupreethi426/Leetcode/tree/master/0151-reverse-words-in-a-string) |
