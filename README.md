@@ -84,6 +84,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/vishnupreethi426/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/vishnupreethi426/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vishnupreethi426/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vishnupreethi426/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/vishnupreethi426/Leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/vishnupreethi426/Leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/vishnupreethi426/Leetcode/tree/master/3524-find-x-value-of-array-i) |
@@ -178,6 +179,7 @@
 | [1140-stone-game-ii](https://github.com/vishnupreethi426/Leetcode/tree/master/1140-stone-game-ii) |
 | [2256-minimum-average-difference](https://github.com/vishnupreethi426/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/vishnupreethi426/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vishnupreethi426/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/vishnupreethi426/Leetcode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/vishnupreethi426/Leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/vishnupreethi426/Leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -213,6 +215,7 @@
 | [1510-stone-game-iv](https://github.com/vishnupreethi426/Leetcode/tree/master/1510-stone-game-iv) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnupreethi426/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vishnupreethi426/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vishnupreethi426/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/vishnupreethi426/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/vishnupreethi426/Leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/vishnupreethi426/Leetcode/tree/master/3620-network-recovery-pathways) |
@@ -810,4 +813,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/vishnupreethi426/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vishnupreethi426/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
