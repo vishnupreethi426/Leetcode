@@ -68,6 +68,7 @@
 | [2029-stone-game-ix](https://github.com/vishnupreethi426/Leetcode/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishnupreethi426/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vishnupreethi426/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/vishnupreethi426/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/vishnupreethi426/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vishnupreethi426/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/vishnupreethi426/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -334,6 +335,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vishnupreethi426/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vishnupreethi426/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishnupreethi426/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/vishnupreethi426/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vishnupreethi426/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -750,6 +752,7 @@
 | [0085-maximal-rectangle](https://github.com/vishnupreethi426/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/vishnupreethi426/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/vishnupreethi426/Leetcode/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/vishnupreethi426/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Memoization
 |  |
 | ------- |
